@@ -246,8 +246,8 @@ This plugin is licensed under GPL v2 or later.
 ## 👨‍💻 Support
 
 For support, feature requests, or bug reports:
-- Email: support@privacyshield.com
-- Documentation: https://privacyshield.com/docs
+- Email: adnancyber90@gmail.com
+- Documentation: https://adnancyber-he.github.io
 
 ## 🎯 Roadmap
 
@@ -271,3 +271,4 @@ Developed with ❤️ for small businesses who deserve enterprise-level security
 **Version:** 1.0.0  
 **Last Updated:** December 2025  
 **Tested up to:** WordPress 6.4
+
